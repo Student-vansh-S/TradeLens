@@ -1,0 +1,42 @@
+.notfound-page {
+  padding: 40px 0;
+  background: #fff;
+  font-family: "Arvo", serif;
+  text-align: center;
+}
+
+.notfound-page h1 {
+  font-size: 100px;
+  margin-bottom: 20px;
+}
+
+.notfound-page .notfound-img {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto 30px;
+}
+
+.notfound-page h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.notfound-page p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn-home {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-home:hover {
+  background-color: #43a047;
+}
